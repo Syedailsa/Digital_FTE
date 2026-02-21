@@ -6,6 +6,7 @@
       {
         "id": "c35b25c0d960e089",
         "type": "tabs",
+        "dimension": 71.05704697986577,
         "children": [
           {
             "id": "65d6b8bf47719797",
@@ -13,12 +14,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Welcome.md",
+                "file": "Done/EMAIL_19c7fdff73153f7a.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Welcome"
+              "title": "EMAIL_19c7fdff73153f7a"
             }
           }
         ]
@@ -26,15 +27,20 @@
       {
         "id": "6f2a6d73d3fb3328",
         "type": "tabs",
+        "dimension": 28.942953020134226,
         "children": [
           {
             "id": "083a06cf7dd2f630",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "Company_Handbook.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Company_Handbook"
             }
           }
         ]
@@ -201,22 +207,40 @@
   },
   "active": "65d6b8bf47719797",
   "lastOpenFiles": [
-    "Done/TASK_Receipt-2894-5340.md",
-    "Needs_Action/TASK_Receipt-2894-5340.md",
-    "Inbox/Receipt-2894-5340.pdf",
-    "orchestrator.py",
-    "Done/TASK_The Quran.md",
-    "Needs_Action/TASK_The Quran.md",
-    "Inbox/The Quran.txt",
-    "simple_watcher.py",
-    "watcher.py",
-    "uv.lock",
-    "pyproject.toml",
-    "Company_Handbook.md",
-    "Dashboard.md",
-    "Done",
-    "New folder",
-    "Needs_Action",
-    "Welcome.md"
+    "Needs_Action/EMAIL_19c7fdff73153f7a.md",
+    "Approved/EMAIL_19c7fdff73153f7a.md",
+    "Done/EMAIL_19c7fdff73153f7a.md",
+    "Plans/Plan.md",
+    "Approved/DRAFT_EMAIL_19c7fdff73153f7a.md",
+    "Done/Processed_Drafts/EMAIL_19c7fdff73153f7a.md",
+    "Welcome.md",
+    "Plans/Plan_EMAIL_19c7fdff73153f7a.md",
+    "Done/Processed_Drafts",
+    "Plans/PLAN_EMAIL_19c7fdff73153f7a.md",
+    "Plans",
+    "Done/EMAIL_19a20efb21fd9be0.md",
+    "Done/EMAIL_19807968293853a6.md",
+    "Done/EMAIL_197fa88f04697ece.md",
+    "Done/EMAIL_197f9d0a3a746bca.md",
+    "Done/EMAIL_197ee3530b84be0c.md",
+    "Done/EMAIL_19649b0b8e22035e.md",
+    "Done/EMAIL_1962104f797ce391.md",
+    "Done/EMAIL_192d2b1507d69cdb.md",
+    "Done/EMAIL_191d1b889d8279c5.md",
+    "Done/EMAIL_1913890ab5d4f096.md",
+    "Done/EMAIL_191389059a38e978.md",
+    "Done/EMAIL_190678fd3dcba91d.md",
+    "Done/EMAIL_18fff2f58a5bd3fe.md",
+    "Done/EMAIL_18fff2f3bb3893a0.md",
+    "Done/EMAIL_18fff2f080ac3aa5.md",
+    "Done/EMAIL_18fdec6ae64ef310.md",
+    "token.json",
+    "credentials.json",
+    "requirements.txt",
+    "gmail_watcher.py",
+    "credentials.json.json",
+    "Untitled",
+    "client_secret_933880901479-oqf3arjfcsabm8c2iqkqf4cc79015s87.apps.googleusercontent.com.json",
+    "Inbox/Receipt-2894-5340.pdf"
   ]
 }

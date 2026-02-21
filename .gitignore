@@ -8,3 +8,8 @@ wheels/
 
 # Virtual environments
 .venv
+
+token.json
+gcp-oauth.keys.json
+.mcp.json
+

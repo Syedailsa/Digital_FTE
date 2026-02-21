@@ -1,0 +1,10 @@
+# watcher for python
+watchdog
+
+# gmail API dependencies
+google-api-python-client 
+google-auth-httplib2 
+google-auth-oauthlib
+
+# gmail mcp
+@gongrzhe/server-gmail-autoauth-mcp auth
